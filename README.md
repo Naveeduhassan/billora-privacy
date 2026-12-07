@@ -1,6 +1,6 @@
 # Billora — Privacy Policy Webpage
 
-This repository hosts the official, public Privacy Policy website for **Billora — Simple Invoice Maker** (`com.billora.app`), developed by **NH TechLabs**.
+This repository hosts the official, public Privacy Policy website for **Billora — Simple Invoice Maker** (`com.nhtechlabs.billora`), developed by **NH TechLabs**.
 
 It is formatted as a single, self-contained, mobile-friendly HTML document (`index.html`) designed for zero-maintenance hosting on **GitHub Pages**.
 
@@ -81,19 +81,13 @@ Once deployed, your live privacy policy URL will be:
 https://<your-github-username>.github.io/billora-privacy/
 ```
 
-For example, if your GitHub username is `naveed048`, the live URL will be:
+For example, the live URL for `Naveeduhassan` is:
 ```text
-https://naveed048.github.io/billora-privacy/
+https://naveeduhassan.github.io/billora-privacy/
 ```
 
 ---
 
-## 📝 Remaining Placeholders Checklist
+## ✅ Contact & Compliance Checklist
 
-Before submitting this URL to Google Play Console:
-- [ ] Open `index.html` and replace `[Effective Date, e.g., November 21, 2026]` with the confirmed date.
-- [ ] Replace `[Developer/Contact Name, e.g., Naveed Ul Hassan]` with the official developer contact name.
-- [ ] Replace `[Contact Email, e.g., support@nhtechlabs.com]` with the verified support email.
-- [ ] Replace `[Official Website URL, e.g., https://nhtechlabs.com]` with your website or GitHub developer profile.
-- [ ] Replace `[Physical / Mailing Address, City, Country]` with the developer mailing address.
-- [ ] Commit and push the updated `index.html` to update the live site.
+All contact details, effective dates, package identifier (`com.nhtechlabs.billora`), and scoped Android Auto Backup disclosures (`android:allowBackup="true"` for `SQLite/billora.db`, excluding `SecureStore`) have been populated in `index.html`.
