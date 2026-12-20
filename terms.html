@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service — Billora (Simple Invoice Maker)</title>
+  <meta name="description" content="Terms of Service for Billora — Simple Invoice Maker (com.nhtechlabs.billora) by NH TechLabs. Transparent terms for offline invoicing, local SQLite storage, backups, PIN security, and user rights.">
+  <meta name="theme-color" content="#172554">
+  <link rel="canonical" href="https://naveeduhassan.github.io/billora-privacy/terms.html">
+  <style>
+    :root {
+      --primary-navy: #172554;
+      --primary-navy-light: #1e3a8a;
+      --accent-emerald: #047857;
+      --accent-emerald-bg: #047857;
+      --accent-emerald-light: #ecfdf5;
+      --accent-emerald-border: #a7f3d0;
+      --accent-amber: #b45309;
+      --accent-amber-light: #fffbeb;
+      --accent-amber-border: #fde68a;
+      --accent-info: #1d4ed8;
+      --accent-info-light: #eff6ff;
+      --accent-info-border: #bfdbfe;
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #334155;
+      --text-light: #475569;
+      --border-color: #cbd5e1;
+      --border-subtle: #e2e8f0;
+      --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-stack);
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.7;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Accessible Focus Ring */
+    a:focus-visible,
+    button:focus-visible,
+    [tabindex]:focus-visible {
+      outline: 3px solid #2563eb;
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    /* Skip to Main Content Link */
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background-color: #ffffff;
+      color: var(--primary-navy);
+      padding: 12px 18px;
+      font-weight: 700;
+      z-index: 999;
+      border: 2px solid var(--primary-navy);
+      border-radius: 8px;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      left: 16px;
+      top: 16px;
+    }
+
+    /* Top Sticky Brand Bar */
+    .brand-bar {
+      background-color: var(--primary-navy);
+      color: #ffffff;
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
+    }
+
+    .brand-bar-inner {
+      max-width: 880px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand-logo-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+
+    .brand-icon {
+      background-color: var(--accent-emerald-bg);
+      color: #ffffff;
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .brand-title-wrap {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-title {
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+    }
+
+    .brand-subtitle {
+      font-size: 12px;
+      color: #cbd5e1;
+      font-weight: 500;
+    }
+
+    /* Header Legal Navigation */
+    .legal-nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .nav-pill {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      text-decoration: none;
+      color: #e2e8f0;
+      background-color: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-pill:hover {
+      background-color: rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+    }
+
+    .nav-pill[aria-current="page"] {
+      background-color: var(--accent-emerald-bg);
+      border-color: #34d399;
+      color: #ffffff;
+    }
+
+    /* Main Layout */
+    .container {
+      max-width: 880px;
+      margin: 32px auto 64px auto;
+      padding: 0 20px;
+    }
+
+    .policy-card {
+      background-color: var(--bg-card);
+      border-radius: 16px;
+      border: 1px solid var(--border-subtle);
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+      padding: 48px;
+      min-width: 0;
+      overflow-wrap: break-word;
+    }
+
+    /* Hero Header */
+    .policy-header {
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 28px;
+      margin-bottom: 32px;
+    }
+
+    .policy-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--accent-emerald-light);
+      color: #065f46;
+      border: 1px solid var(--accent-emerald-border);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin-bottom: 16px;
+    }
+
+    .policy-title {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--primary-navy);
+      line-height: 1.25;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+
+    .policy-subtitle {
+      font-size: 18px;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .policy-meta-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px 20px;
+      background-color: var(--bg-page);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 16px 18px;
+      font-size: 14px;
+    }
+
+    @media (min-width: 560px) {
+      .policy-meta-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .meta-item {
+      color: var(--text-muted);
+      min-width: 0;
+    }
+
+    .meta-item strong {
+      color: var(--primary-navy);
+      display: block;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin-bottom: 2px;
+    }
+
+    /* Quick Plain-Language Summary */
+    .summary-strip {
+      background-color: #f8fafc;
+      border-left: 4px solid var(--accent-emerald-bg);
+      border-top: 1px solid var(--border-subtle);
+      border-right: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+      border-radius: 0 10px 10px 0;
+      padding: 16px 20px;
+      margin-bottom: 28px;
+      font-size: 14.5px;
+      color: var(--text-muted);
+    }
+
+    .summary-strip strong {
+      color: var(--primary-navy);
+    }
+
+    /* Table of Contents */
+    .toc-card {
+      background-color: #f1f5f9;
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 40px;
+    }
+
+    .toc-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--primary-navy);
+      margin-bottom: 14px;
+    }
+
+    .toc-list {
+      list-style-type: none;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 9px;
+    }
+
+    @media (min-width: 640px) {
+      .toc-list {
+        grid-template-columns: 1fr 1fr;
+        gap: 9px 28px;
+      }
+    }
+
+    .toc-link {
+      color: var(--primary-navy-light);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      display: inline-block;
+      padding: 2px 0;
+    }
+
+    .toc-link:hover {
+      color: var(--accent-emerald);
+      text-decoration: underline;
+    }
+
+    /* Sections */
+    .policy-section {
+      margin-bottom: 36px;
+      scroll-margin-top: 84px;
+    }
+
+    .section-heading {
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--primary-navy);
+      margin-bottom: 14px;
+      padding-top: 4px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .subheading {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--primary-navy);
+      margin: 18px 0 8px 0;
+    }
+
+    .policy-section p {
+      margin-bottom: 14px;
+      color: var(--text-main);
+    }
+
+    .policy-section ul,
+    .policy-section ol {
+      margin: 12px 0 18px 22px;
+      color: var(--text-main);
+    }
+
+    .policy-section li {
+      margin-bottom: 8px;
+    }
+
+    .policy-section strong {
+      color: var(--primary-navy);
+    }
+
+    .policy-section a {
+      color: var(--primary-navy-light);
+      font-weight: 600;
+      overflow-wrap: anywhere;
+    }
+
+    .policy-section a:hover {
+      color: var(--accent-emerald);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      background-color: #f1f5f9;
+      color: var(--primary-navy);
+      padding: 1px 6px;
+      border-radius: 4px;
+      border: 1px solid #e2e8f0;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    /* Callouts (WCAG AA compliant contrast) */
+    .callout {
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 18px 0;
+      font-size: 14.5px;
+      line-height: 1.65;
+    }
+
+    .callout-success {
+      background-color: var(--accent-emerald-light);
+      border: 1px solid var(--accent-emerald-border);
+      color: #064e3b;
+    }
+
+    .callout-success strong {
+      color: #065f46;
+    }
+
+    .callout-warning {
+      background-color: var(--accent-amber-light);
+      border: 1px solid var(--accent-amber-border);
+      color: #78350f;
+    }
+
+    .callout-warning strong {
+      color: #92400e;
+    }
+
+    .callout-info {
+      background-color: var(--accent-info-light);
+      border: 1px solid var(--accent-info-border);
+      color: #1e3a8a;
+    }
+
+    .callout-info strong {
+      color: #1e40af;
+    }
+
+    /* Contact Card */
+    .contact-card {
+      background-color: #f8fafc;
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 24px;
+      margin-top: 16px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 560px) {
+      .contact-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .contact-field {
+      font-size: 14.5px;
+    }
+
+    .contact-field-wide {
+      grid-column: 1 / -1;
+    }
+
+    .contact-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-light);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 3px;
+    }
+
+    .contact-val {
+      font-weight: 600;
+      color: var(--primary-navy);
+      word-break: break-word;
+    }
+
+    .contact-val a {
+      color: var(--primary-navy-light);
+      text-decoration: underline;
+    }
+
+    .back-top-wrap {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 14px;
+    }
+
+    /* Footer */
+    .footer {
+      background-color: #ffffff;
+      border-top: 1px solid var(--border-subtle);
+      padding: 36px 20px;
+      text-align: center;
+      color: var(--text-light);
+      font-size: 14px;
+    }
+
+    .footer-inner {
+      max-width: 880px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .footer-brand {
+      font-weight: 700;
+      color: var(--primary-navy);
+      font-size: 15px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 4px;
+    }
+
+    .footer-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      color: var(--primary-navy);
+      text-decoration: underline;
+    }
+
+    .footer-copy {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--text-light);
+    }
+
+    @media (max-width: 640px) {
+      .policy-card {
+        padding: 24px 18px;
+        border-radius: 12px;
+      }
+      .container {
+        margin: 16px auto 40px auto;
+        padding: 0 14px;
+      }
+      .policy-title {
+        font-size: 26px;
+      }
+      .toc-card {
+        padding: 18px 18px;
+      }
+      .policy-section {
+        scroll-margin-top: 112px;
+      }
+    }
+
+    @media print {
+      .brand-bar,
+      .toc-card,
+      .back-top-wrap,
+      .skip-link {
+        display: none;
+      }
+      body {
+        background: #ffffff;
+        font-size: 11pt;
+      }
+      .container {
+        margin: 0;
+        padding: 0;
+        max-width: 100%;
+      }
+      .policy-card {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to Terms of Service</a>
+
+  <!-- Top Sticky Brand Bar -->
+  <header class="brand-bar">
+    <div class="brand-bar-inner">
+      <a class="brand-logo-group" href="index.html" aria-label="NH TechLabs Billora legal pages">
+        <div class="brand-icon" aria-hidden="true">B</div>
+        <div class="brand-title-wrap">
+          <span class="brand-title">NH TechLabs</span>
+          <span class="brand-subtitle">Billora — Simple Invoice Maker</span>
+        </div>
+      </a>
+      <nav class="legal-nav" aria-label="Legal documents">
+        <a class="nav-pill" href="index.html">Privacy Policy</a>
+        <a class="nav-pill" href="terms.html" aria-current="page">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <article class="policy-card">
+
+      <!-- Document Header -->
+      <header class="policy-header">
+        <div class="policy-badge">
+          Offline-First Business Utility Terms
+        </div>
+        <h1 class="policy-title">Terms of Service</h1>
+        <p class="policy-subtitle">Billora — Simple Invoice Maker for Android</p>
+
+        <div class="policy-meta-grid">
+          <div class="meta-item">
+            <strong>Application Provider</strong>
+            NH TechLabs (Naveed Ul Hassan)
+          </div>
+          <div class="meta-item">
+            <strong>Google Play Package ID</strong>
+            <code>com.nhtechlabs.billora</code>
+          </div>
+          <div class="meta-item">
+            <strong>Document Version</strong>
+            Version 1.0
+          </div>
+          <div class="meta-item">
+            <strong>Effective &amp; Updated Date</strong>
+            December 20, 2026
+          </div>
+        </div>
+      </header>
+
+      <div class="summary-strip">
+        <strong>Plain-Language Summary:</strong> Billora is a free, offline-first Android invoicing tool stored directly on your device. NH TechLabs does not run user accounts, cloud servers, ads, or analytics. You own your invoice records and remain responsible for verifying tax rules, keeping backups, and securing your device.
+      </div>
+
+      <!-- Table of Contents -->
+      <nav class="toc-card" aria-label="Table of contents">
+        <h2 class="toc-title">Table of Contents</h2>
+        <ol class="toc-list">
+          <li><a class="toc-link" href="#section-1">1. Introduction &amp; Application Provider</a></li>
+          <li><a class="toc-link" href="#section-2">2. Acceptance of Terms</a></li>
+          <li><a class="toc-link" href="#section-3">3. Eligibility &amp; Permitted Use</a></li>
+          <li><a class="toc-link" href="#section-4">4. Prohibited Activities</a></li>
+          <li><a class="toc-link" href="#section-5">5. Invoice Accuracy &amp; User Responsibilities</a></li>
+          <li><a class="toc-link" href="#section-6">6. Local Data Storage &amp; Ownership</a></li>
+          <li><a class="toc-link" href="#section-7">7. Backup &amp; Restoration Responsibilities</a></li>
+          <li><a class="toc-link" href="#section-8">8. PIN &amp; Biometric Security</a></li>
+          <li><a class="toc-link" href="#section-9">9. Financial &amp; Tax Compliance Disclaimer</a></li>
+          <li><a class="toc-link" href="#section-10">10. Intellectual Property Rights</a></li>
+          <li><a class="toc-link" href="#section-11">11. Third-Party Services &amp; Device Functions</a></li>
+          <li><a class="toc-link" href="#section-12">12. Application Availability, Pricing &amp; Updates</a></li>
+          <li><a class="toc-link" href="#section-13">13. Reasonable Limitations of Liability</a></li>
+          <li><a class="toc-link" href="#section-14">14. Mandatory Consumer Protection Rights (Including EEA &amp; UK)</a></li>
+          <li><a class="toc-link" href="#section-15">15. Changes to These Terms of Service</a></li>
+          <li><a class="toc-link" href="#section-16">16. Developer Contact &amp; Support Information</a></li>
+          <li><a class="toc-link" href="#section-17">17. Effective Date &amp; Document Version</a></li>
+        </ol>
+      </nav>
+
+      <!-- Section 1 -->
+      <section id="section-1" class="policy-section">
+        <h2 class="section-heading">1. Introduction &amp; Application Provider</h2>
+        <p>
+          These Terms of Service ("Terms") govern your download, installation, and use of the <strong>Billora — Simple Invoice Maker</strong> Android mobile application (Google Play package identifier <code>com.nhtechlabs.billora</code>, referred to in these Terms as "Billora" or the "Application").
+        </p>
+        <p>
+          Billora is developed and provided by <strong>NH TechLabs</strong>, an independent software developer brand led by <strong>Naveed Ul Hassan</strong> ("NH TechLabs", "we", "our", or "us").
+        </p>
+        <p>
+          These Terms should be read alongside our <a href="index.html">Privacy Policy</a>, which explains how Billora stores business and invoice data locally on your device without operating remote servers or analytics trackers.
+        </p>
+      </section>
+
+      <!-- Section 2 -->
+      <section id="section-2" class="policy-section">
+        <h2 class="section-heading">2. Acceptance of Terms</h2>
+        <p>
+          By installing, opening, or using Billora on your Android device, you acknowledge that you have read, understood, and agree to be bound by these Terms. If you are using Billora on behalf of a shop, sole proprietorship, partnership, or business entity, you confirm that you have authority to accept these Terms on behalf of that business.
+        </p>
+        <p>
+          If you do not agree to these Terms, do not install or use Billora, and remove it from your device.
+        </p>
+      </section>
+
+      <!-- Section 3 -->
+      <section id="section-3" class="policy-section">
+        <h2 class="section-heading">3. Eligibility &amp; Permitted Use</h2>
+        <p>
+          Billora is a commercial billing, receipt-formatting, and local invoice ledger utility designed for shopkeepers, small businesses, freelancers, and service providers aged 18 or older (or the age of legal majority in your jurisdiction).
+        </p>
+        <p>
+          Subject to your compliance with these Terms, NH TechLabs grants you a personal, non-exclusive, non-transferable, revocable license to install and use Billora on compatible Android devices that you own or control for lawful personal or commercial invoicing and record-keeping purposes.
+        </p>
+        <p>Current core capabilities provided in Billora include:</p>
+        <ul>
+          <li>Creating and editing business profiles (store name, contact details, currency settings, optional tax identifier, logo, return policy, and receipt footer text).</li>
+          <li>Creating, editing, viewing, searching, and soft-deleting invoices with line items, integer minor-unit calculations, line-level and invoice-level discounts, optional percentage tax rates, payment methods, and payment status tracking (paid, partial, unpaid, or overpaid).</li>
+          <li>Rendering A4 PDF invoices locally for sharing or saving through Android's system share sheet and storage picker, printing PDFs via Android's built-in system print service, and previewing 58mm/80mm thermal slip formats (including a hardware-free Demo Printer mode for receipt formatting preview).</li>
+          <li>Creating local JSON backup files, optionally sharing backups externally via Android's system share sheet, restoring validated backups, and optionally securing app entry with a local App Lock PIN and device biometrics.</li>
+        </ul>
+      </section>
+
+      <!-- Section 4 -->
+      <section id="section-4" class="policy-section">
+        <h2 class="section-heading">4. Prohibited Activities</h2>
+        <p>You agree that you will not use Billora to:</p>
+        <ul>
+          <li>Create forged, fraudulent, counterfeit, or deceptive invoices, receipts, or financial records, or facilitate tax evasion, money laundering, or unlawful billing practices.</li>
+          <li>Misrepresent Billora as an official government tax system, regulated accounting authority, or certified fiscal/e-invoicing authority where official certification is required by law.</li>
+          <li>Reverse engineer, decompile, disassemble, tamper with, or extract source code from the compiled Application binary, except to the extent expressly permitted by mandatory applicable law.</li>
+          <li>Redistribute, repackage, resell, sublicense, or publish modified versions of Billora as your own product without prior written permission from NH TechLabs.</li>
+          <li>Use Billora to store or transmit unlawful, abusive, or infringing content, or to violate the privacy or consumer rights of your customers.</li>
+        </ul>
+      </section>
+
+      <!-- Section 5 -->
+      <section id="section-5" class="policy-section">
+        <h2 class="section-heading">5. Invoice Accuracy &amp; User Responsibilities</h2>
+        <p>
+          Billora provides automated arithmetic calculations (such as subtotals, discounts, percentage taxes, grand totals, and remaining balances) based strictly on the inputs you enter. While the Application uses integer minor-unit math to reduce rounding errors, <strong>you remain solely responsible</strong> for reviewing and verifying every invoice before issuing, printing, or sharing it.
+        </p>
+        <ul>
+          <li><strong>Data Entry &amp; Verification:</strong> You are responsible for verifying item descriptions, quantities, unit prices, discounts, tax rates, totals, payment records, currency settings, and customer details.</li>
+          <li><strong>Statutory Invoice Fields:</strong> Local commercial and tax regulations vary by country and industry. You are responsible for confirming whether your invoices require specific legal disclosures (such as tax registration numbers, customer tax IDs, sequential numbering rules, or government QR codes) that Billora does not automatically validate or certify.</li>
+          <li><strong>Customer Privacy Notice:</strong> When entering customer names or phone numbers into Billora and sending invoices via external apps, you are responsible for complying with privacy and data-protection rules applicable to your business relationship with your customers.</li>
+        </ul>
+      </section>
+
+      <!-- Section 6 -->
+      <section id="section-6" class="policy-section">
+        <h2 class="section-heading">6. Local Data Storage &amp; Ownership</h2>
+        <p>
+          Billora operates as an <strong>offline-first</strong> application. All business profiles, customer entries, invoice sequences, invoice line items, and preferences are stored locally on your Android device in a private SQLite database (<code>billora.db</code>) inside Android's application sandbox.
+        </p>
+        <ul>
+          <li><strong>Full Ownership of Your Records:</strong> You retain complete ownership and control of all business, customer, and invoice data you enter or generate in Billora. NH TechLabs claims no ownership over your records and cannot access, view, or retrieve them.</li>
+          <li><strong>No NH TechLabs Cloud Servers:</strong> NH TechLabs does not operate user accounts, cloud databases, or synchronization servers. Billora performs zero outbound network transmissions from application code.</li>
+          <li><strong>Soft Deletion Behavior:</strong> When you delete an invoice inside Billora, the record is marked as soft-deleted (<code>is_deleted = 1</code>) and hidden from active lists, customer ledgers, and totals so sequential invoice numbering and history remain consistent. Soft-deleted records stay in the local SQLite database and are included in exported JSON backups until you clear app storage via Android Settings or uninstall Billora without opting to keep app data.</li>
+        </ul>
+      </section>
+
+      <!-- Section 7 -->
+      <section id="section-7" class="policy-section">
+        <h2 class="section-heading">7. Backup &amp; Restoration Responsibilities</h2>
+        <p>
+          Because NH TechLabs does not store your records on remote servers, <strong>data preservation against device loss, theft, hardware failure, factory resets, or accidental uninstallation depends on your backup practices</strong>.
+        </p>
+        <ul>
+          <li><strong>Local JSON Backups:</strong> When you tap <em>Create Local Backup</em>, Billora generates an unencrypted JSON snapshot (<code>Billora-Backup-YYYY-MM-DD.json</code>) in internal app storage and prompts you to save an accessible copy to a user-selected folder (such as Downloads) using Android's Storage Access Framework (SAF).</li>
+          <li><strong>Optional External Export:</strong> When you tap <em>Share / Export Backup Copy</em>, Billora hands the file to Android's system share sheet so you can manually save or send it via an app you choose (such as Google Drive or email). Billora does not connect directly to cloud APIs or run automatic background uploads.</li>
+          <li><strong>OS-Level Android Auto Backup:</strong> Billora configures Android Auto Backup (<code>android:allowBackup="true"</code>) and uninstall data retention prompts (<code>android:hasFragileUserData="true"</code>) scoped solely to <code>SQLite/billora.db</code> (strictly excluding hardware Keystore-bound PIN credentials and transient SQLite write-ahead log <code>-wal</code>/<code>-shm</code> files). This optional OS backup runs on Android's system schedule and is controlled by your device's Google Account backup settings and Google's own terms, not by NH TechLabs. Because Android Auto Backup excludes volatile write-ahead log files and runs periodically rather than in real time, OS backups and device-to-device migrations do not guarantee complete recovery of every very recent transaction that has not yet been checkpointed into <code>billora.db</code> or manually exported to a JSON backup.</li>
+          <li><strong>Backup Security &amp; Overwrite Warning:</strong> Manual JSON backup files are stored in <strong>unencrypted plaintext</strong>. You are solely responsible for safeguarding exported backup files and any cloud/email account where you store them. When you confirm a <em>Restore from Backup</em> action, the validated backup replaces your active local SQLite records. Always verify you have selected the intended backup before confirming a restore.</li>
+        </ul>
+        <div class="callout callout-warning">
+          <strong>Important Backup Notice:</strong> Neither manual snapshots nor OS-level Android Auto Backup guarantees complete recovery of every recent transaction if a device fails before a manual export or SQLite checkpoint occurs. For critical records, create regular manual JSON backups and keep copies in safe storage. If you lose your device or clear app data without an available backup, NH TechLabs cannot recover your invoices or customer ledger.
+        </div>
+      </section>
+
+      <!-- Section 8 -->
+      <section id="section-8" class="policy-section">
+        <h2 class="section-heading">8. PIN &amp; Biometric Security</h2>
+        <p>
+          Billora offers an optional <strong>App Lock</strong> feature allowing you to protect app access and sensitive actions (such as invoice deletion and backup restoration) with a 4- to 6-digit PIN and optional device biometric authentication (fingerprint or face unlock via Android's biometric system prompt).
+        </p>
+        <ul>
+          <li><strong>Local Credential Storage:</strong> Your PIN is never transmitted to NH TechLabs and is never stored in plaintext. It is derived locally using salted <code>PBKDF2-HMAC-SHA256</code> (100,000 iterations) and stored in Android's Keystore-backed secure storage (<code>SecureStore</code>), accompanied by temporary lockout cooldowns after repeated failed attempts.</li>
+          <li><strong>No Remote PIN Reset:</strong> Because NH TechLabs has no server connection or account system, we cannot remotely view, reset, or bypass a forgotten App Lock PIN.</li>
+          <li><strong>Scope &amp; Physical Device Security:</strong> While App Lock restricts casual in-app access and Android sandboxing isolates app files on unmodified devices, the underlying <code>billora.db</code> database and manual JSON backups are not application-level encrypted. You remain responsible for securing your device with a strong OS screen lock, avoiding rooted or compromised firmware, and protecting backup files.</li>
+        </ul>
+      </section>
+
+      <!-- Section 9 -->
+      <section id="section-9" class="policy-section">
+        <h2 class="section-heading">9. Financial &amp; Tax Compliance Disclaimer</h2>
+        <div class="callout callout-info">
+          <strong>Not Accounting, Tax, or Legal Advice:</strong> Billora is a general-purpose invoicing and record-organization software tool. Neither Billora nor NH TechLabs provides accounting, auditing, bookkeeping, tax filing, GST/VAT/sales-tax registration, or legal advice.
+        </div>
+        <p>
+          Billora is not certified by or affiliated with any government tax authority (including federal, provincial, state, or local revenue agencies) and does not perform electronic fiscalization, government invoice reporting, or statutory audit archiving. You should consult a qualified accountant, tax advisor, or legal professional regarding tax calculations, invoice retention periods, and statutory reporting rules in your jurisdiction.
+        </p>
+      </section>
+
+      <!-- Section 10 -->
+      <section id="section-10" class="policy-section">
+        <h2 class="section-heading">10. Intellectual Property Rights</h2>
+        <ul>
+          <li><strong>NH TechLabs Property:</strong> Billora's application code, user interface design, visual layout, PDF/receipt templates, icons, "Billora" branding, and documentation are the intellectual property of NH TechLabs and are protected by applicable copyright and intellectual property laws. All rights not expressly granted in these Terms are reserved.</li>
+          <li><strong>Your Content:</strong> All business logos, store details, customer entries, product descriptions, notes, JSON backups, and generated PDF invoices created using your data remain 100% yours.</li>
+          <li><strong>Open-Source Components:</strong> Billora incorporates open-source software libraries (such as React Native, Expo modules, and cryptographic utilities). Those libraries remain subject to their respective open-source licenses.</li>
+        </ul>
+      </section>
+
+      <!-- Section 11 -->
+      <section id="section-11" class="policy-section">
+        <h2 class="section-heading">11. Third-Party Services &amp; Device Functions</h2>
+        <p>
+          Billora does not integrate advertising networks, behavioral analytics SDKs, crash-reporting trackers, or third-party payment processors. However, when you choose to interact with external system capabilities on your phone, separate third-party terms apply:
+        </p>
+        <ul>
+          <li><strong>Google Play Store:</strong> App distribution, updates, and eligibility checks are governed by the Google Play Terms of Service.</li>
+          <li><strong>User-Selected Sharing &amp; Storage Apps:</strong> When you export an invoice PDF or JSON backup through Android's system share sheet or document picker (e.g., WhatsApp, Gmail, Google Drive, or a file manager), your use of those external apps is governed by their respective terms and privacy policies.</li>
+          <li><strong>Android System Print &amp; Backup Services:</strong> Printing A4 PDFs uses Android's system print framework and installed print plugins, while optional Android Auto Backup uses your device's Google Backup service.</li>
+          <li><strong>Thermal Printing Note:</strong> Billora currently formats 58mm and 80mm thermal slip previews and includes a hardware-free <em>Demo Printer</em> simulation mode for testing ESC/POS receipt formatting. Direct physical Bluetooth thermal printer hardware connectivity is not included in the current production release.</li>
+        </ul>
+      </section>
+
+      <!-- Section 12 -->
+      <section id="section-12" class="policy-section">
+        <h2 class="section-heading">12. Application Availability, Pricing &amp; Updates</h2>
+        <ul>
+          <li><strong>Current Pricing Model:</strong> Billora is currently provided free of charge with no advertisements, no paid subscriptions, and no in-app purchases.</li>
+          <li><strong>Offline Availability:</strong> Core invoicing, ledger lookup, PDF generation, and local backups work offline without relying on NH TechLabs server uptime.</li>
+          <li><strong>Updates &amp; Compatibility:</strong> NH TechLabs may release updates via Google Play to improve stability, security, or Android OS compatibility, or may discontinue future maintenance of the Application upon reasonable notice where practicable. Because Billora has no remote kill-switch, existing versions installed on compatible devices continue functioning offline unless removed by you or incompatible with future OS changes.</li>
+        </ul>
+      </section>
+
+      <!-- Section 13 -->
+      <section id="section-13" class="policy-section">
+        <h2 class="section-heading">13. Reasonable Limitations of Liability</h2>
+        <p>
+          To the maximum extent permitted by applicable law, Billora is provided on an <strong>"as is"</strong> and <strong>"as available"</strong> basis without implied warranties of merchantability, fitness for a particular regulatory or tax purpose, or uninterrupted compatibility across all third-party Android devices or custom manufacturer firmware.
+        </p>
+        <p>
+          To the fullest extent permitted by applicable law (and subject strictly to Section 14 below), NH TechLabs shall not be liable for indirect, incidental, consequential, or special damages, loss of profits, revenue, business goodwill, or data loss arising from:
+        </p>
+        <ul>
+          <li>Errors, omissions, or miscalculations in invoice amounts, discounts, taxes, or customer entries made or left unverified by you;</li>
+          <li>Loss of local data due to device damage, theft, OS reset, rooted/modified firmware, uninstallation without keeping app data, or failure to maintain an external backup;</li>
+          <li>Overwriting active records during a user-confirmed backup restoration, or unauthorized third-party access to unencrypted backup files or an unlocked physical device;</li>
+          <li>Actions, outages, or privacy practices of external apps (such as messaging, email, print plugins, or personal cloud storage apps) chosen by you.</li>
+        </ul>
+        <p>
+          Nothing in these Terms limits or excludes NH TechLabs' liability for fraud, fraudulent misrepresentation, willful misconduct, gross negligence, death or personal injury caused by negligence, or any other liability that cannot lawfully be excluded or limited under applicable law.
+        </p>
+      </section>
+
+      <!-- Section 14 -->
+      <section id="section-14" class="policy-section">
+        <h2 class="section-heading">14. Mandatory Consumer Protection Rights (Including EEA &amp; UK)</h2>
+        <div class="callout callout-success">
+          <strong>Statutory Rights Preserved:</strong> Nothing in these Terms waives, restricts, or excludes any mandatory consumer protection, digital content, or statutory warranty rights granted to you under the laws of your country of residence.
+        </div>
+        <p>
+          If you qualify as a consumer under mandatory applicable law—including consumers residing in the <strong>European Economic Area (EEA)</strong> under EU digital content rules (such as Directive (EU) 2019/770 and national implementing laws), the <strong>United Kingdom</strong> (such as the Consumer Rights Act 2015), or other jurisdictions with non-waivable statutory consumer protections:
+        </p>
+        <ul>
+          <li>You retain all mandatory statutory remedies for lack of conformity, updates, or defective digital content or services provided by applicable law.</li>
+          <li>Any disclaimer, warranty limitation, or liability cap in Section 13 applies only to the extent permitted by the mandatory consumer laws of your jurisdiction and does not override non-waivable consumer rights.</li>
+          <li>Where mandatory law gives you the right to bring a claim or rely on the statutory protections of your local courts or consumer authorities, those rights remain unaffected.</li>
+        </ul>
+      </section>
+
+      <!-- Section 15 -->
+      <section id="section-15" class="policy-section">
+        <h2 class="section-heading">15. Changes to These Terms of Service</h2>
+        <p>
+          NH TechLabs may update these Terms from time to time to reflect changes in Billora's features, technical architecture, or applicable legal and Google Play requirements. When we make updates:
+        </p>
+        <ul>
+          <li>The revised Terms will be published at this webpage (<code>https://naveeduhassan.github.io/billora-privacy/terms.html</code>) with an updated <em>Document Version</em> and <em>Effective &amp; Updated Date</em>.</li>
+          <li>If we introduce material changes affecting new features (for example, optional cloud services or paid features in a future release), we will provide clear prior notice within the Application or store release notes where appropriate.</li>
+          <li>Continued use of Billora after the effective date of revised Terms indicates your acceptance of the updated Terms, without limiting your right to stop using and uninstall the Application at any time.</li>
+        </ul>
+      </section>
+
+      <!-- Section 16 -->
+      <section id="section-16" class="policy-section">
+        <h2 class="section-heading">16. Developer Contact &amp; Support Information</h2>
+        <p>
+          If you have questions about these Terms of Service, need support with Billora, or wish to reach the developer, please contact us using the official details below:
+        </p>
+
+        <div class="contact-card">
+          <div class="contact-grid">
+            <div class="contact-field">
+              <div class="contact-label">Developer Brand</div>
+              <div class="contact-val">NH TechLabs</div>
+            </div>
+            <div class="contact-field">
+              <div class="contact-label">Lead / Contact Person</div>
+              <div class="contact-val">Naveed Ul Hassan</div>
+            </div>
+            <div class="contact-field">
+              <div class="contact-label">Support &amp; Legal Inquiries Email</div>
+              <div class="contact-val"><a href="mailto:nhtechlabs990@gmail.com">nhtechlabs990@gmail.com</a></div>
+            </div>
+            <div class="contact-field">
+              <div class="contact-label">Application Package ID</div>
+              <div class="contact-val"><code>com.nhtechlabs.billora</code></div>
+            </div>
+            <div class="contact-field">
+              <div class="contact-label">Developer Portfolio</div>
+              <div class="contact-val"><a href="https://naveed-ul-hassan-portfolio.onrender.com/" target="_blank" rel="noopener noreferrer">naveed-ul-hassan-portfolio.onrender.com</a></div>
+            </div>
+            <div class="contact-field">
+              <div class="contact-label">Developer GitHub</div>
+              <div class="contact-val"><a href="https://github.com/Naveeduhassan" target="_blank" rel="noopener noreferrer">github.com/Naveeduhassan</a></div>
+            </div>
+            <div class="contact-field contact-field-wide">
+              <div class="contact-label">Mailing / Physical Contact</div>
+              <div class="contact-val">Available upon inquiry via official support email (<a href="mailto:nhtechlabs990@gmail.com">nhtechlabs990@gmail.com</a>).</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 17 -->
+      <section id="section-17" class="policy-section">
+        <h2 class="section-heading">17. Effective Date &amp; Document Version</h2>
+        <ul>
+          <li><strong>Document Title:</strong> Billora — Simple Invoice Maker Terms of Service</li>
+          <li><strong>Document Version:</strong> 1.0</li>
+          <li><strong>Effective Date:</strong> December 20, 2026</li>
+          <li><strong>Last Updated:</strong> December 20, 2026</li>
+          <li><strong>Official Privacy Policy:</strong> <a href="index.html">https://naveeduhassan.github.io/billora-privacy/</a></li>
+          <li><strong>Official Terms of Service URL:</strong> <a href="terms.html">https://naveeduhassan.github.io/billora-privacy/terms.html</a></li>
+        </ul>
+
+        <div class="back-top-wrap">
+          <a href="#main-content">Back to top</a>
+          <a href="index.html">Read Privacy Policy</a>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">NH TechLabs &bull; Billora — Simple Invoice Maker</div>
+      <div>Package Identifier: <code>com.nhtechlabs.billora</code> &bull; Offline Invoicing Utility</div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Privacy Policy</a>
+        <a href="terms.html" aria-current="page">Terms of Service</a>
+        <a href="#section-6">Local Storage</a>
+        <a href="#section-7">Backups</a>
+        <a href="#section-14">Consumer Rights</a>
+        <a href="#section-16">Contact</a>
+      </nav>
+      <div class="footer-copy">
+        &copy; 2026 NH TechLabs. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
